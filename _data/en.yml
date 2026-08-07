@@ -1,3 +1,7 @@
+legal:
+  company_name: "Gatito Pirata Technologies EIRL"
+  ruc: "20616175221"
+
 nav:
   links:
     - label: "About"
@@ -88,6 +92,8 @@ footer:
   blurb: "Web development and SaaS studio based in Lima, Peru."
   company_heading: "Company"
   contact_heading: "Contact"
+  legal_heading: "Legal"
   services_label: "Services"
   products_label: "Products"
-  copyright: "© 2026 Gatito Pirata Technologies. All rights reserved."
+  terms_label: "Terms & Conditions"
+  copyright: "© 2026 Gatito Pirata Technologies EIRL. All rights reserved."

@@ -1,4 +1,5 @@
 {% assign t = site.data[page.lang] %}
+{% if page.lang == 'en' %}{% assign home = '/en/' %}{% else %}{% assign home = '/' %}{% endif %}
 <footer id="contacto">
   <div class="wrap">
     <div class="footer-grid">
@@ -8,8 +9,12 @@
       </div>
       <div class="footer-col">
         <h4>{{ t.footer.company_heading }}</h4>
-        <a href="#servicios">{{ t.footer.services_label }}</a>
-        <a href="#productos">{{ t.footer.products_label }}</a>
+        <a href="{{ home }}#servicios">{{ t.footer.services_label }}</a>
+        <a href="{{ home }}#productos">{{ t.footer.products_label }}</a>
+      </div>
+      <div class="footer-col">
+        <h4>{{ t.footer.legal_heading }}</h4>
+        <a href="{{ home }}terms/">{{ t.footer.terms_label }}</a>
       </div>
       <div class="footer-col">
         <h4>{{ t.footer.contact_heading }}</h4>
