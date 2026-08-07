@@ -1,0 +1,20 @@
+title: "Gatito Pirata Technologies"
+description: "Estudio de desarrollo web y SaaS en Lima, Perú. Construimos con Ruby on Rails y React, y operamos nuestros propios productos SaaS: CourseBook y BrickGestor."
+url: "https://gatitopirata.com"
+baseurl: ""
+
+lang: es
+
+markdown: kramdown
+sass:
+  style: compressed
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - node_modules
+  - vendor

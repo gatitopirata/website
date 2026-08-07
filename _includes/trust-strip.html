@@ -1,0 +1,8 @@
+{% assign t = site.data[page.lang] %}
+<div class="trust">
+  <div class="wrap">
+    {% for pill in t.trust %}
+      <span class="pill">{{ pill }}</span>
+    {% endfor %}
+  </div>
+</div>

@@ -1,0 +1,19 @@
+{% assign t = site.data[page.lang] %}
+<section id="servicios">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">{{ t.services.tag }}</span>
+      <h2>{{ t.services.heading }}</h2>
+      <p>{{ t.services.intro }}</p>
+    </div>
+    <div class="services-grid">
+      {% for item in t.services.items %}
+        <div class="service-card">
+          {% include icons/service-{{ item.icon }}.svg %}
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.body }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

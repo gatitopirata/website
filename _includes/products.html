@@ -1,0 +1,26 @@
+{% assign t = site.data[page.lang] %}
+<section id="productos" class="products">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">{{ t.products.tag }}</span>
+      <h2>{{ t.products.heading }}</h2>
+      <p>{{ t.products.intro }}</p>
+    </div>
+    <div class="product-grid">
+      {% for item in t.products.items %}
+        <div class="product-card">
+          <div class="product-badge {{ item.badge_class }}">{{ item.badge }}</div>
+          <h3>{{ item.name }}</h3>
+          <p>{{ item.body }}</p>
+          <a href="{{ item.url }}" target="_blank" rel="noopener" class="product-link">
+            <span>{{ item.link_label }}</span>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,23 @@
+{% assign t = site.data[page.lang] %}
+<footer id="contacto">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand"><span>🐱‍👤 Gatito Pirata Technologies</span></div>
+        <p style="margin-top:14px; max-width:320px; font-size:0.92rem;">{{ t.footer.blurb }}</p>
+      </div>
+      <div class="footer-col">
+        <h4>{{ t.footer.company_heading }}</h4>
+        <a href="#servicios">{{ t.footer.services_label }}</a>
+        <a href="#productos">{{ t.footer.products_label }}</a>
+      </div>
+      <div class="footer-col">
+        <h4>{{ t.footer.contact_heading }}</h4>
+        <a href="mailto:hola@gatitopirata.com">hola@gatitopirata.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>{{ t.footer.copyright }}</span>
+    </div>
+  </div>
+</footer>

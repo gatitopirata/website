@@ -1,0 +1,25 @@
+{% assign t = site.data[page.lang] %}
+<header>
+  <nav class="nav wrap">
+    <div class="brand">
+      {% include cat-icon.svg %}
+      <span>Gatito Pirata</span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      {% for link in t.nav.links %}
+        <a href="{{ link.href }}">{{ link.label }}</a>
+      {% endfor %}
+      <div class="lang-toggle">
+        <a href="/" class="lang-es{% if page.lang == 'es' %} active{% endif %}">ES</a>
+        <a href="/en/" class="lang-en{% if page.lang == 'en' %} active{% endif %}">EN</a>
+      </div>
+    </div>
+    <a href="#contacto" class="nav-cta desktop-only-cta">{{ t.nav.cta }}</a>
+    <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')"
+      aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#0E3B43" stroke-width="2">
+        <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round" />
+      </svg>
+    </button>
+  </nav>
+</header>

@@ -1,0 +1,36 @@
+{% assign t = site.data[page.lang] %}
+<section id="nosotros">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="founder-card">
+        <div class="founder-avatar">GP</div>
+        <h3>{{ t.about.founder.name }}</h3>
+        <span class="founder-role">{{ t.about.founder.role }}</span>
+        <p style="margin:0; font-size:0.95rem; color:#3a4845; line-height:1.6;">{{ t.about.founder.bio }}</p>
+        <div class="founder-stats">
+          {% for stat in t.about.founder.stats %}
+            <div><b>{{ stat.value }}</b><span>{{ stat.label }}</span></div>
+          {% endfor %}
+          <div>
+            <a href="{{ t.about.founder.linkedin_url }}">
+              <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 50 50"
+                fill="currentColor" style="display: block; width: 38.5px; height: 38.5px; color: var(--teal-deep);">
+                <path
+                  d="M41,4H9C6.24,4,4,6.24,4,9v32c0,2.76,2.24,5,5,5h32c2.76,0,5-2.24,5-5V9C46,6.24,43.76,4,41,4z M17,20v19h-6V20H17z M11,14.47c0-1.4,1.2-2.47,3-2.47s2.93,1.07,3,2.47c0,1.4-1.12,2.53-3,2.53C12.2,17,11,15.87,11,14.47z M39,39h-6c0,0,0-9.26,0-10 c0-2-1-4-3.5-4.04h-0.08C27,24.96,26,27.02,26,29c0,0.91,0,10,0,10h-6V20h6v2.56c0,0,1.93-2.56,5.81-2.56 c3.97,0,7.19,2.73,7.19,8.26V39z">
+                </path>
+              </svg>
+            </a>
+            <span>{{ t.about.founder.linkedin_label }}</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-copy">
+        <span class="section-tag">{{ t.about.tag }}</span>
+        <h2 style="margin-bottom:18px;">{{ t.about.heading }}</h2>
+        {% for paragraph in t.about.paragraphs %}
+          <p>{{ paragraph }}</p>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

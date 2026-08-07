@@ -1,0 +1,93 @@
+nav:
+  links:
+    - label: "Nosotros"
+      href: "#nosotros"
+    - label: "Servicios"
+      href: "#servicios"
+    - label: "Productos"
+      href: "#productos"
+    - label: "Tecnología"
+      href: "#stack"
+    - label: "Contacto"
+      href: "#contacto"
+  cta: "Hablemos"
+
+hero:
+  headline_html: 'Saqueamos lo complicado.<br>Dejamos software <span class="accent">a flote</span>.'
+  lead: "Somos un estudio de desarrollo web y SaaS en Lima, Perú. Construimos con Ruby on Rails y React, y mantenemos vivos nuestros propios productos: CourseBook y BrickGestor."
+  cta_primary: "Empezar un proyecto →"
+  cta_secondary: "Ver productos"
+  image_caption: "El es Pulguín"
+
+trust:
+  - "🌎 Equipo remoto, base en Lima"
+  - "⚓ +2 productos SaaS propios"
+  - "🛠️ Ruby on Rails + React"
+
+about:
+  tag: "La tripulación"
+  heading: "Construido por gente que ya navegó estas aguas"
+  paragraphs:
+    - "Gatito Pirata Technologies nace de quince años de experiencia construyendo software: desde el MVP de uno de los primeros e-commerce en Facebook de Perú, hasta plataformas usadas por miles de usuarios en startups de EE.UU. y Canadá."
+    - "Hoy aplicamos esa misma experiencia a cada proyecto: arquitectura sólida desde el día uno, sin sorpresas después del lanzamiento."
+  founder:
+    name: "Gustavo Leon"
+    role: "Fundador & Full-Stack Developer"
+    bio: "Más de 15 años construyendo productos digitales en marketing, RR.HH., PropTech y SaaS, en equipos remotos de varios países."
+    stats:
+      - value: "15+"
+        label: "Años de experiencia"
+      - value: "2"
+        label: "Productos propios"
+    linkedin_url: "https://www.linkedin.com/in/gustavo-leon-4607198/"
+    linkedin_label: "LinkedIn"
+
+services:
+  tag: "La tripulación hace"
+  heading: "Dos formas de trabajar con nosotros"
+  intro: "Ya sea que necesites un producto a medida o quieras lanzar tu propio SaaS, navegamos el proyecto de punta a punta."
+  items:
+    - icon: web
+      title: "Desarrollo web a medida"
+      body: "Sitios, paneles internos y aplicaciones a la medida de tu negocio, construidos con Rails y React desde cero."
+    - icon: saas
+      title: "Productos SaaS"
+      body: "Diseñamos, construimos y operamos productos de suscripción propios — y aplicamos lo aprendido a tu proyecto."
+    - icon: support
+      title: "Soporte y mantenimiento"
+      body: "No desaparecemos al lanzar. Damos mantenimiento continuo, mejoras y soporte directo con el equipo que construyó tu producto."
+
+products:
+  tag: "El tesoro encontrado"
+  heading: "Productos que construimos y usamos"
+  intro: "No solo escribimos código para otros: operamos nuestro propio software, todos los días."
+  items:
+    - badge: "CB"
+      badge_class: "badge-cb"
+      name: "CourseBook"
+      body: "Crea y vende cursos interactivos basados en texto. Convierte tu conocimiento en un curso que tus estudiantes amarán."
+      url: "https://coursebook.app/"
+      link_label: "Visitar coursebook.app"
+    - badge: "BG"
+      badge_class: "badge-bg"
+      name: "BrickGestor"
+      body: "Software simple e intuitivo de gestión de inventario, diseñado especialmente para fans adultos del LEGO® (AFOLs)."
+      url: "https://brickgestor.app/"
+      link_label: "Visitar brickgestor.app"
+
+stack:
+  tag: "Las herramientas a bordo"
+  heading: "Nuestro stack tecnológico"
+
+cta_banner:
+  heading: "¿Listo para zarpar con tu proyecto?"
+  body: "Cuéntanos qué necesitas construir. Te respondemos en menos de 24 horas."
+  cta: "Escríbenos →"
+
+footer:
+  blurb: "Estudio de desarrollo web y SaaS con sede en Lima, Perú."
+  company_heading: "Empresa"
+  contact_heading: "Contacto"
+  services_label: "Servicios"
+  products_label: "Productos"
+  copyright: "© 2026 Gatito Pirata Technologies. Todos los derechos reservados."

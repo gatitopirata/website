@@ -1,0 +1,16 @@
+{% assign t = site.data[page.lang] %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>{{ t.hero.headline_html }}</h1>
+      <p class="lead">{{ t.hero.lead }}</p>
+      <div class="hero-ctas">
+        <a href="#contacto" class="btn btn-primary">{{ t.hero.cta_primary }}</a>
+        <a href="#productos" class="btn btn-ghost">{{ t.hero.cta_secondary }}</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="{{ '/assets/images/pulguin-2.jpeg' | relative_url }}" title="{{ t.hero.image_caption }}" alt="{{ t.hero.image_caption }}" />
+    </div>
+  </div>
+</section>
