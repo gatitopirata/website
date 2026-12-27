@@ -16,6 +16,16 @@ bundle exec jekyll serve
 
 Then open http://localhost:4000.
 
+## Logo
+
+[`logo/`](logo/) holds the logo files and the script that draws them. It is not published with the site. After changing `logo/build.mjs`, run it to regenerate the logo files, the link preview and the iPhone icon (it needs `brew install librsvg`):
+
+```bash
+node logo/build.mjs
+```
+
+The nav icon (`_includes/cat-icon.svg`) and `favicon.ico` are not written by the script.
+
 ## Deployment
 
 Pushes to `main` trigger [`.github/workflows/pages.yml`](.github/workflows/pages.yml), which builds the site with Jekyll and publishes it via GitHub Pages (GitHub Actions deployment). The custom domain (`gatitopirata.com`) is configured via the [`CNAME`](CNAME) file.

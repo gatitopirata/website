@@ -12,7 +12,18 @@ sass:
 plugins:
   - jekyll-seo-tag
 
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/images/link-preview.png
+        width: 1200
+        height: 630
+        alt: "Gatito Pirata Technologies"
+
 exclude:
+  - logo
   - Gemfile
   - Gemfile.lock
   - README.md
